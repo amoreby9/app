@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Laporan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="icon-btn" onclick="goBack()">←</button>
+            <h2>Detail Laporan</h2>
+            <button class="icon-btn">⋮</button>
+        </div>
+
+        <div class="detail-photo">
+            <img src="" alt="Foto Laporan" id="detailPhoto">
+        </div>
+
+        <div class="detail-info">
+            <div class="info-row">
+                <span class="info-label">Kategori:</span>
+                <span class="info-value">Sampah Liar</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Deskripsi:</span>
+                <span class="info-value">Tumpukan sampah di bawah jembatan</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">📍 Jalan Mawar, Bandung</span>
+            </div>
+        </div>
+
+        <h3>Status Laporan</h3>
+        <div class="status-list">
+            <div class="status-item">
+                <span class="status-icon">✓</span>
+                <div class="status-info">
+                    <div class="status-title">Dikirim</div>
+                    <div class="status-subtitle">Laporan berhasil dikirim, kami akan...</div>
+                </div>
+                <button class="btn-link">→</button>
+            </div>
+
+            <div class="status-item">
+                <span class="status-icon">⏱️</span>
+                <div class="status-info">
+                    <div class="status-title">Ditanggapi</div>
+                    <div class="status-subtitle">Terverifikasi, sedang menunggu...</div>
+                </div>
+                <button class="btn-link">→</button>
+            </div>
+
+            <div class="status-item disabled">
+                <span class="status-icon">🔧</span>
+                <div class="status-info">
+                    <div class="status-title">Ditangani</div>
+                    <div class="status-subtitle">Dikerjakan, Remaining: 3d 18h</div>
+                </div>
+                <button class="btn-link">→</button>
+            </div>
+        </div>
+
+        <button class="btn-primary btn-full" onclick="goToHome()">Lihat Laporan Saya</button>
+        <button class="btn-secondary btn-full" onclick="goToCreateReport()">Buat Laporan Baru</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

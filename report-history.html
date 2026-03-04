@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Laporan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="icon-btn" onclick="goBack()">←</button>
+            <h2>Riwayat Laporan</h2>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active">Semua</button>
+            <button class="tab">Proses</button>
+            <button class="tab">Selesai</button>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item" onclick="goToReportDetail()">
+                <div class="timeline-icon">🗑️</div>
+                <div class="timeline-content">
+                    <div class="timeline-title">Sampah Liar</div>
+                    <div class="timeline-subtitle">Bandung, 1 hr lalu</div>
+                    <div class="timeline-time">19 Mar</div>
+                </div>
+            </div>
+
+            <div class="timeline-item" onclick="goToReportDetail()">
+                <div class="timeline-icon">🛣️</div>
+                <div class="timeline-content">
+                    <div class="timeline-title">Selokan Mampet</div>
+                    <div class="timeline-subtitle">Muka, 2 hr lalu</div>
+                    <div class="timeline-time">Selesai</div>
+                </div>
+            </div>
+
+            <div class="timeline-item" onclick="goToReportDetail()">
+                <div class="timeline-icon">⚠️</div>
+                <div class="timeline-content">
+                    <div class="timeline-title">Pengkrasan Panjanan</div>
+                    <div class="timeline-subtitle">Jendela, 1 hr lalu</div>
+                    <div class="timeline-time">Selesai</div>
+                </div>
+            </div>
+
+            <div class="timeline-item" onclick="goToReportDetail()">
+                <div class="timeline-icon">💡</div>
+                <div class="timeline-content">
+                    <div class="timeline-title">Selokan Minat</div>
+                    <div class="timeline-subtitle">Bandung, 1 hr lalu</div>
+                    <div class="timeline-time">Selesai</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-btn" onclick="goToHome()">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Beranda</span>
+            </button>
+            <button class="nav-btn">
+                <span class="nav-icon">📊</span>
+                <span class="nav-label">Riwayat</span>
+            </button>
+            <button class="nav-btn">
+                <span class="nav-icon">💬</span>
+                <span class="nav-label">Percakapan</span>
+            </button>
+            <button class="nav-btn">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Profil</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Lingkungan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Aplikasi Lingkungan</h2>
+            <button class="icon-btn">🔍</button>
+        </div>
+
+        <div class="card report-card" onclick="goToCreateReport()">
+            <div class="card-image">
+                <svg viewBox="0 0 300 150" class="city-bg">
+                    <rect x="0" y="0" width="300" height="150" fill="#d0d0d0"/>
+                    <rect x="40" y="60" width="25" height="60" fill="#888"/>
+                    <rect x="70" y="50" width="30" height="70" fill="#999"/>
+                    <rect x="105" y="65" width="22" height="55" fill="#888"/>
+                    <rect x="132" y="45" width="35" height="75" fill="#999"/>
+                    <rect x="172" y="55" width="28" height="65" fill="#888"/>
+                    <rect x="205" y="60" width="25" height="60" fill="#999"/>
+                    <rect x="235" y="50" width="30" height="70" fill="#888"/>
+                </svg>
+                <div class="overlay-btn">
+                    <span class="camera-icon">📷</span>
+                    <span>Buat Laporan</span>
+                </div>
+            </div>
+        </div>
+
+        <h3>Laporan Terakhir</h3>
+
+        <div class="report-list">
+            <div class="report-item" onclick="goToReportHistory()">
+                <span class="report-icon">🗑️</span>
+                <div class="report-info">
+                    <div class="report-title">Sampah Liar</div>
+                    <div class="report-subtitle">Belum Proses • Bandung</div>
+                </div>
+                <div class="report-time">3 hr lalu</div>
+            </div>
+
+            <div class="report-item" onclick="goToReportHistory()">
+                <span class="report-icon">🛣️</span>
+                <div class="report-info">
+                    <div class="report-title">Jalan Mawar</div>
+                    <div class="report-subtitle">Dalam Proses • Jembatan</div>
+                </div>
+                <div class="report-time">Kemarin</div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-btn active">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Beranda</span>
+            </button>
+            <button class="nav-btn" onclick="goToCreateReport()">
+                <span class="nav-icon">➕</span>
+                <span class="nav-label">Buat</span>
+            </button>
+            <button class="nav-btn" onclick="goToReportHistory()">
+                <span class="nav-icon">📋</span>
+                <span class="nav-label">Riwayat</span>
+            </button>
+            <button class="nav-btn">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Profil</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

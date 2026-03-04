@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Laporan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="icon-btn" onclick="goBack()">←</button>
+            <h2>Buat Laporan</h2>
+            <button class="icon-btn">⋮</button>
+        </div>
+
+        <div class="photo-thumbnail">
+            <img id="thumbnailImage" src="" alt="Foto Laporan">
+        </div>
+
+        <div class="form-group">
+            <label>Kategori</label>
+            <select id="category" class="form-control">
+                <option value="sampah">Sampah Liar</option>
+                <option value="jalan">Jalan Rusak</option>
+                <option value="lampu">Lampu Mati</option>
+                <option value="selokan">Selokan Tersumbat</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Deskripsi</label>
+            <textarea id="description" class="form-control" rows="4">Tumpukan sampah di bawah jembatan</textarea>
+        </div>
+
+        <div class="form-group">
+            <label>📍 Jalan Mawar, Bandung</label>
+        </div>
+
+        <button class="btn-primary btn-full" onclick="submitReport()">Kirim Laporan</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

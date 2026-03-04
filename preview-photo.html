@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview Foto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="icon-btn" onclick="goBack()">←</button>
+            <h2>Buat Laporan</h2>
+            <button class="icon-btn">⋮</button>
+        </div>
+
+        <div class="photo-preview-large">
+            <img id="previewImage" src="" alt="Preview">
+            <div class="photo-status">Ambil Foto... 75%</div>
+        </div>
+
+        <button class="btn-primary btn-full" onclick="goToReportForm()">Batal</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

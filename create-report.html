@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Laporan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="icon-btn" onclick="goBack()">←</button>
+            <h2>Buat Laporan</h2>
+            <button class="icon-btn">⋮</button>
+        </div>
+
+        <div class="photo-preview" id="photoPreview" onclick="openCamera()">
+            <div class="photo-placeholder">
+                <span class="camera-icon-large">📷</span>
+                <p>Ambil Foto</p>
+            </div>
+            <input type="file" id="photoInput" accept="image/*" capture="environment" style="display:none">
+        </div>
+
+        <div class="form-group">
+            <label>Kategori</label>
+            <select id="category" class="form-control">
+                <option value="">Sampah Liar</option>
+                <option value="jalan">Jalan Rusak</option>
+                <option value="lampu">Lampu Mati</option>
+                <option value="selokan">Selokan Tersumbat</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Deskripsi</label>
+            <textarea id="description" class="form-control" rows="3" placeholder="Tumpukan sampah di bawah jembatan..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>📍 Jalan Mawar, Bandung</label>
+        </div>
+
+        <button class="btn-primary btn-full" onclick="goToCamera()">Kirim</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
